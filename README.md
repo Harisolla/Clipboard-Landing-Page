@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: Add your Frontend Mentor solution URL here
-- Live Site URL: Add your live site URL here
+- Solution URL: [Frontend Mentor solution](https://www.frontendmentor.io/solutions/responsive-clipboard-landing-page-using-css-grid-and-flexbox-a1LYZMtkW2)
+- Live Site URL: [Clipboard landing page](https://harisolla.github.io/Clipboard-Landing-Page/)
 
 ## My process
 
@@ -103,4 +103,4 @@ Instead of copying a complete solution, I worked through the issues one by one s
 
 ## Author
 
-- Frontend Mentor - Add your Frontend Mentor profile here
+- Frontend Mentor - [@Harisolla](https://www.frontendmentor.io/profile/Harisolla)
